@@ -1,0 +1,289 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.medicinereminder"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+11-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:5:5-81
+11-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:5:22-78
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:6:5-77
+12-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:6:22-74
+13    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+13-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:7:5-74
+13-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:7:22-71
+14    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+14-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:8:5-75
+14-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:8:22-72
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:9:5-68
+15-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:9:22-65
+16    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+16-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:10:5-81
+16-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:10:22-78
+17    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+17-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:11:5-78
+17-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:11:22-75
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+18-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:12:5-77
+18-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:12:22-74
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_HEALTH" />
+19-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:13:5-84
+19-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:13:22-81
+20    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+20-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:14:5-95
+20-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:14:22-92
+21    <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+22    <!-- <uses-sdk android:minSdkVersion="21" /> -->
+23    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+23-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:10:5-79
+23-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:10:22-76
+24    <uses-permission android:name="android.permission.INTERNET" />
+24-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:11:5-67
+24-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:11:22-64
+25
+26    <permission
+26-->[androidx.core:core:1.13.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7faf3607279f6e84100a8e3ad4184290\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+27        android:name="com.medicinereminder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+27-->[androidx.core:core:1.13.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7faf3607279f6e84100a8e3ad4184290\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+28        android:protectionLevel="signature" />
+28-->[androidx.core:core:1.13.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7faf3607279f6e84100a8e3ad4184290\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+29
+30    <uses-permission android:name="com.medicinereminder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+30-->[androidx.core:core:1.13.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7faf3607279f6e84100a8e3ad4184290\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+30-->[androidx.core:core:1.13.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7faf3607279f6e84100a8e3ad4184290\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+31
+32    <application
+32-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:16:5-60:19
+33        android:allowBackup="true"
+33-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:17:9-35
+34        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+34-->[androidx.core:core:1.13.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7faf3607279f6e84100a8e3ad4184290\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+35        android:debuggable="true"
+36        android:extractNativeLibs="true"
+37        android:icon="@drawable/ic_launcher"
+37-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:18:9-45
+38        android:label="Medicine Reminder"
+38-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:19:9-42
+39        android:supportsRtl="true"
+39-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:20:9-35
+40        android:testOnly="true"
+41        android:theme="@style/AppTheme" >
+41-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:21:9-40
+42        <activity
+42-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:23:9-30:20
+43            android:name="com.medicinereminder.LoginActivity"
+43-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:24:13-42
+44            android:exported="true" >
+44-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:25:13-36
+45            <intent-filter>
+45-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:26:13-29:29
+46                <action android:name="android.intent.action.MAIN" />
+46-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:27:17-69
+46-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:27:25-66
+47
+48                <category android:name="android.intent.category.LAUNCHER" />
+48-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:28:17-77
+48-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:28:27-74
+49            </intent-filter>
+50        </activity>
+51        <activity
+51-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:32:9-80
+52            android:name="com.medicinereminder.AdminHomeActivity"
+52-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:32:19-52
+53            android:exported="false" />
+53-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:32:53-77
+54        <activity
+54-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:33:9-79
+55            android:name="com.medicinereminder.UserHomeActivity"
+55-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:33:19-51
+56            android:exported="false" />
+56-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:33:52-76
+57        <activity
+57-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:34:9-82
+58            android:name="com.medicinereminder.AddMedicineActivity"
+58-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:34:19-54
+59            android:exported="false" />
+59-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:34:55-79
+60        <activity
+60-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:36:9-43:72
+61            android:name="com.medicinereminder.ReminderActivity"
+61-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:37:13-45
+62            android:excludeFromRecents="true"
+62-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:38:13-46
+63            android:exported="false"
+63-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:39:13-37
+64            android:launchMode="singleInstance"
+64-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:40:13-48
+65            android:showOnLockScreen="true"
+65-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:41:13-44
+66            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+66-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:43:13-69
+67            android:turnScreenOn="true" />
+67-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:42:13-40
+68
+69        <service
+69-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:45:9-48:40
+70            android:name="com.medicinereminder.ReminderService"
+70-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:46:13-44
+71            android:exported="false"
+71-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:48:13-37
+72            android:foregroundServiceType="health" />
+72-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:47:13-51
+73
+74        <receiver
+74-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:50:9-58:20
+75            android:name="com.medicinereminder.AlarmReceiver"
+75-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:51:13-42
+76            android:exported="true" >
+76-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:52:13-36
+77            <intent-filter>
+77-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:53:13-57:29
+78                <action android:name="android.intent.action.BOOT_COMPLETED" />
+78-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:54:17-79
+78-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:54:25-76
+79                <action android:name="com.medicinereminder.ALARM_ACTION" />
+79-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:55:17-76
+79-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:55:25-73
+80                <action android:name="com.medicinereminder.SNOOZE_ACTION" />
+80-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:56:17-77
+80-->C:\Users\Vikash\Downloads\MedicineReminderApp\MedicineReminderApp\app\src\main\AndroidManifest.xml:56:25-74
+81            </intent-filter>
+82        </receiver>
+83
+84        <provider
+84-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\88ce22343419d4c18b2a0844c9fa74a2\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+85            android:name="androidx.startup.InitializationProvider"
+85-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\88ce22343419d4c18b2a0844c9fa74a2\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+86            android:authorities="com.medicinereminder.androidx-startup"
+86-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\88ce22343419d4c18b2a0844c9fa74a2\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+87            android:exported="false" >
+87-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\88ce22343419d4c18b2a0844c9fa74a2\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+88            <meta-data
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\88ce22343419d4c18b2a0844c9fa74a2\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+89                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+89-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\88ce22343419d4c18b2a0844c9fa74a2\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+90                android:value="androidx.startup" />
+90-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\88ce22343419d4c18b2a0844c9fa74a2\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+91            <meta-data
+91-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\138fd88ae871f1f5c05db372bf48ac75\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+92                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+92-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\138fd88ae871f1f5c05db372bf48ac75\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+93                android:value="androidx.startup" />
+93-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\138fd88ae871f1f5c05db372bf48ac75\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+94            <meta-data
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+96                android:value="androidx.startup" />
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+97        </provider>
+98
+99        <service
+99-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:14:9-23:19
+100            android:name="com.google.firebase.components.ComponentDiscoveryService"
+100-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:15:13-84
+101            android:directBootAware="true"
+101-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+102            android:exported="false" >
+102-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:16:13-37
+103            <meta-data
+103-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:17:13-19:85
+104                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+104-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:18:17-122
+105                android:value="com.google.firebase.components.ComponentRegistrar" />
+105-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:19:17-82
+106            <meta-data
+106-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:20:13-22:85
+107                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+107-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:21:17-111
+108                android:value="com.google.firebase.components.ComponentRegistrar" />
+108-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\7c9dea7f3df5d2295de64e8118b37ad5\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:22:17-82
+109            <meta-data
+109-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+110                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+110-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+111                android:value="com.google.firebase.components.ComponentRegistrar" />
+111-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+112            <meta-data
+112-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\1c3dd87c964c6398eadf217c72b9a284\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+113                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+113-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\1c3dd87c964c6398eadf217c72b9a284\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+114                android:value="com.google.firebase.components.ComponentRegistrar" />
+114-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\1c3dd87c964c6398eadf217c72b9a284\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+115        </service>
+116
+117        <activity
+117-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\fd3d2aa5fbd3c942084487a1cc2f1065\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+118            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+118-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\fd3d2aa5fbd3c942084487a1cc2f1065\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+119            android:exported="false"
+119-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\fd3d2aa5fbd3c942084487a1cc2f1065\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+120            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+120-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\fd3d2aa5fbd3c942084487a1cc2f1065\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+121
+122        <provider
+122-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+123            android:name="com.google.firebase.provider.FirebaseInitProvider"
+123-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+124            android:authorities="com.medicinereminder.firebaseinitprovider"
+124-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+125            android:directBootAware="true"
+125-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+126            android:exported="false"
+126-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+127            android:initOrder="100" />
+127-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\a497db450f7c0f928f4bdd3f0e6b2567\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+128
+129        <meta-data
+129-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\6999bfb00e592b4a70cd4ebe580811df\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+130            android:name="com.google.android.gms.version"
+130-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\6999bfb00e592b4a70cd4ebe580811df\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+131            android:value="@integer/google_play_services_version" />
+131-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\6999bfb00e592b4a70cd4ebe580811df\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+132
+133        <receiver
+133-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+134            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+134-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+135            android:directBootAware="false"
+135-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+136            android:enabled="true"
+136-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+137            android:exported="true"
+137-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+138            android:permission="android.permission.DUMP" >
+138-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+139            <intent-filter>
+139-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+140                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+140-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+140-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+141            </intent-filter>
+142            <intent-filter>
+142-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+143                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+143-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+143-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+144            </intent-filter>
+145            <intent-filter>
+145-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+146                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+146-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+146-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+147            </intent-filter>
+148            <intent-filter>
+148-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+149                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+149-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+149-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Vikash\.gradle\caches\9.0-milestone-1\transforms\b025404115bd04f580ed59e4045dfa6b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+150            </intent-filter>
+151        </receiver>
+152    </application>
+153
+154</manifest>

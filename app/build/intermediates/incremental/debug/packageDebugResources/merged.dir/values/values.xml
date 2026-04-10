@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accentTeal">#00897B</color>
+    <color name="backgroundLight">#F0F4F8</color>
+    <color name="colorAccent">#2E7D32</color>
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="error">#E53935</color>
+    <color name="lightBlue">#E3F2FD</color>
+    <color name="lightGreen">#E8F5E9</color>
+    <color name="primaryBlue">#1565C0</color>
+    <color name="primaryGreen">#2E7D32</color>
+    <color name="success">#43A047</color>
+    <color name="textDark">#1A1A2E</color>
+    <color name="textGray">#6B7280</color>
+    <color name="warning">#F59E0B</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="app_name">Medicine Reminder</string>
+    <string name="channel_desc">Reminds you to take medicines on time</string>
+    <string name="channel_name">Medicine Reminders</string>
+    <string name="gcm_defaultSenderId" translatable="false">439524274034</string>
+    <string name="google_api_key" translatable="false">AIzaSyAOveyCjcD54GlzuqJnSeu7_Hzc8Iq2yWc</string>
+    <string name="google_app_id" translatable="false">1:439524274034:android:a5ea4c8cc3b52f04a3b7eb</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAOveyCjcD54GlzuqJnSeu7_Hzc8Iq2yWc</string>
+    <string name="google_storage_bucket" translatable="false">medicinereminderapp-3df2b.firebasestorage.app</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="mark_taken">Mark as Taken</string>
+    <string name="medicine_name_hint">e.g. Paracetamol, Vitamin C</string>
+    <string name="no_medicines">No medicines added yet.</string>
+    <string name="notification_title">Medicine Reminder</string>
+    <string name="pick_time">Pick Time</string>
+    <string name="project_id" translatable="false">medicinereminderapp-3df2b</string>
+    <string name="save">Save Medicine</string>
+    <string name="user_dashboard">My Medicines</string>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/primaryBlue</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/primaryGreen</item>
+        <item name="android:windowBackground">@color/backgroundLight</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="AppTheme.Fullscreen" parent="AppTheme">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

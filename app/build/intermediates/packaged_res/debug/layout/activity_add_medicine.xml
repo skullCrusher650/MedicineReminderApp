@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_add_medicine.xml
+    Form for Admin to add a new medicine: name input + time picker.
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundLight"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Page Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="➕  Add New Medicine"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/primaryBlue"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fill in the details below to add a medicine reminder."
+            android:textSize="13sp"
+            android:textColor="@color/textGray"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Form Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="@color/white"
+            android:layout_marginBottom="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <!-- Medicine Name -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Medicine Name"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textDark"
+                    android:layout_marginBottom="6dp"/>
+
+                <EditText
+                    android:id="@+id/etMedicineName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="e.g. Paracetamol, Vitamin C"
+                    android:inputType="textCapWords"
+                    android:padding="12dp"
+                    android:background="@drawable/edit_text_bg"
+                    android:layout_marginBottom="24dp"
+                    android:textColor="@color/textDark"/>
+
+                <!-- Time Picker Section -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Reminder Time"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textDark"
+                    android:layout_marginBottom="6dp"/>
+
+                <!-- Selected time display -->
+                <TextView
+                    android:id="@+id/tvSelectedTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="No time selected"
+                    android:textSize="14sp"
+                    android:textColor="@color/textGray"
+                    android:padding="12dp"
+                    android:background="@drawable/edit_text_bg"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Pick Time Button -->
+                <Button
+                    android:id="@+id/btnPickTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="🕐  Pick Time"
+                    android:textSize="14sp"
+                    android:textColor="@color/primaryBlue"
+                    android:background="@drawable/btn_outline_bg"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="💾  Save Medicine"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/btn_green_bg"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Cancel Button -->
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Cancel"
+            android:textSize="14sp"
+            android:textColor="@color/textGray"
+            android:background="@drawable/btn_outline_bg"/>
+
+    </LinearLayout>
+</ScrollView>

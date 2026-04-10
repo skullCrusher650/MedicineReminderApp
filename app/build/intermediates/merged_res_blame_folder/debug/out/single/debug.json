@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/drawable_circle_bg.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/drawable/circle_bg.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/layout_activity_login.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/layout_activity_user_home.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/layout/activity_user_home.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/drawable_ic_launcher.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/layout_activity_admin_home.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/layout/activity_admin_home.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/drawable_edit_text_bg.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/drawable/edit_text_bg.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/layout_activity_reminder.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/layout/activity_reminder.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/layout_activity_add_medicine.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/layout/activity_add_medicine.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/layout_medicine_card.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/layout/medicine_card.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/drawable_btn_white_bg.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/drawable/btn_white_bg.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/drawable_btn_primary_bg.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/drawable/btn_primary_bg.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/drawable_btn_outline_bg.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/drawable/btn_outline_bg.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/drawable_btn_green_small_bg.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/drawable/btn_green_small_bg.xml"
+    },
+    {
+        "merged": "com.medicinereminder.app-merged_res-36:/drawable_btn_green_bg.xml.flat",
+        "source": "com.medicinereminder.app-main-38:/drawable/btn_green_bg.xml"
+    }
+]

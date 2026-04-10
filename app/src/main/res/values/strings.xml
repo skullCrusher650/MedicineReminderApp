@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medicine Reminder</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="save">Save Medicine</string>
+    <string name="mark_taken">Mark as Taken</string>
+    <string name="no_medicines">No medicines added yet.</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="user_dashboard">My Medicines</string>
+    <string name="medicine_name_hint">e.g. Paracetamol, Vitamin C</string>
+    <string name="pick_time">Pick Time</string>
+    <string name="notification_title">Medicine Reminder</string>
+    <string name="channel_name">Medicine Reminders</string>
+    <string name="channel_desc">Reminds you to take medicines on time</string>
+</resources>

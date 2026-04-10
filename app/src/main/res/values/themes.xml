@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    themes.xml  (also works as styles.xml for older Gradle setups)
+    Uses a Material/AppCompat theme with our custom blue primary color.
+-->
+<resources>
+
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/primaryBlue</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/primaryGreen</item>
+        <item name="android:windowBackground">@color/backgroundLight</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Splash / fullscreen variant (if needed) -->
+    <style name="AppTheme.Fullscreen" parent="AppTheme">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>

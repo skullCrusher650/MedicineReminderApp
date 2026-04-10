@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    medicine_card.xml
+    Card layout for each medicine item in the RecyclerView.
+    Shows: pill emoji, medicine name, time, and "Mark as Taken" button.
+    The button is shown only in User view (controlled via adapter).
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginStart="4dp"
+    android:layout_marginEnd="4dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="4dp">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:gravity="center_vertical">
+
+            <!-- Left: Pill icon circle -->
+            <TextView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="💊"
+                android:textSize="24sp"
+                android:gravity="center"
+                android:background="@drawable/circle_bg"
+                android:layout_marginEnd="14dp"/>
+
+            <!-- Middle: Name + Time -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvMedicineName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Medicine Name"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textDark"
+                    android:layout_marginBottom="4dp"/>
+
+                <TextView
+                    android:id="@+id/tvMedicineTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Time: --:--"
+                    android:textSize="13sp"
+                    android:textColor="@color/primaryGreen"/>
+
+            </LinearLayout>
+
+            <!-- Right: Mark as Taken button -->
+            <Button
+                android:id="@+id/btnMarkTaken"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Take"
+                android:textSize="12sp"
+                android:textColor="@color/white"
+                android:background="@drawable/btn_green_small_bg"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:visibility="visible"/>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
